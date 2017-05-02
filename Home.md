@@ -22,7 +22,7 @@ GroBot is designed to provide various advantages over existing systems, which in
 
 GroBot is a vertical drip hydroponics system. That means that it delivers nutrients to plants by pumping water up to the top of the stack, and letting it trickle down, through the plant growing medium, and back into the reservoir.
 
-Internally, GroBot uses a [PSoC 4](http://www.cypress.com/documentation/datasheets/psoc-4-psoc-4200-family-datasheet-programmable-system-chip-0) microcontroller in every module. The base module also includes a [CHIP SBC](https://getchip.com/pages/chip), which is tasked mainly with serving the web interface.
+Internally, GroBot uses a [PSoC 4](http://www.cypress.com/documentation/datasheets/psoc-4-psoc-4200-family-datasheet-programmable-system-chip-0) microcontroller in every module. (Although we are transitioning away from that, see the [hardware page](https://github.com/djpetti/grobot/wiki/Hardware) for details.) The base module also includes a [CHIP SBC](https://getchip.com/pages/chip), which is tasked mainly with serving the web interface.
 
 Most low-level functionality is handled by the MCUs, which are programmed in C. The web interface stack includes [Tornado](https://github.com/tornadoweb/tornado/tree/stable) on the backend, and [Polymer](https://www.polymer-project.org/1.0/) on the frontend.
 
