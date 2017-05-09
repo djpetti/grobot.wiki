@@ -6,6 +6,8 @@ The hardware for GroBot is all open source, and fairly complicated. We are curre
 
 All we have at this point are circuit schematics. The only prerequisite for editing them is the [Kicad](http://kicad-pcb.org/) program. If you're not familiar with Kicad, it is quite similar to other programs like Eagle, and should thus be fairly easy to learn.
 
+Incidentally, all of our current work is located in the [hardware](https://github.com/djpetti/grobot/tree/hardware) branch. (There are schematics in the master branch as well, however, these simply reflect the _current_ hardware in the existing prototype, and are for reference only.)
+
 ### What needs to be done?
 
 Currently, only the Base Module schematic is in anything resembling a state of completeness. Initially, then, the GroModule still needs a lot of heavy design work. Furthermore, only the Base Module schematic is done, we still need to lay out the actual board.
