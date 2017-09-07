@@ -16,9 +16,9 @@ Currently, since we have not made a major release, there is very little code in 
 ```
 
 The current (semi) permanent branches are:
-- **hardware** Contains the current work on the GroBot [hardware](https://github.com/djpetti/grobot/wiki/Hardware).
-- **psoc** Contains the code for the PSoC microcontrollers.
-- **web** Contains the code for the web interface.
+- **hardware:** Contains the current work on the GroBot [hardware](https://github.com/djpetti/grobot/wiki/Hardware).
+- **psoc:** Contains the code for the PSoC microcontrollers.
+- **web:** Contains the code for the web interface.
 
 All other branches are probably transient feature branches.
 
@@ -59,7 +59,7 @@ Now navigate to [http://127.0.0.1:8080/](http://127.0.0.1:8080/). Initially, it 
 
 Congratulations! You can now develop the GroBot web interface!
 
-**NOTE:** If you want to get rid of the serial errors, you can pass the ```-m``` option to ```deploy.py```. This enable a simulated module stack, and is very useful for testing.
+**NOTE:** If you want to get rid of the serial errors, you can pass the ```-m``` option to ```deploy.py```. This enables a simulated module stack, and is very useful for testing.
 
 ## Developing the MCU Code
 
