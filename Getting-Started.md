@@ -17,8 +17,7 @@ Currently, since we have not made a major release, there is very little code in 
 
 The current (semi) permanent branches are:
 - **hardware:** Contains the current work on the GroBot [hardware](https://github.com/djpetti/grobot/wiki/Hardware).
-- **psoc:** Contains the code for the PSoC microcontrollers.
-- **web:** Contains the code for the web interface.
+- **devel:** The main development branch. Contains all the latest code for everything.
 
 All other branches are probably transient feature branches.
 
