@@ -64,12 +64,6 @@ Congratulations! You can now develop the GroBot web interface!
 
 Since we currently use a PSoC 4 MCU to control the GroBot modules, in order to edit the code for it, you will have to have [PSoC Creator](http://www.cypress.com/products/psoc-creator-integrated-design-environment-ide) installed. Unfortunately, this only works on Windows. (One of the various reasons we are moving away from the PSoC is so you don't have to change OSes to develop for a different subsystem.)
 
-To access the PSoC code, make sure you are on the right branch:
-
-```
-~$ git checkout psoc
-```
-
 Within the IDE, you should be able to open the "grobot_workspace" workspace. This allows you to open the "grobot_module_controller" project. All PSoC code is included in this project.
 
 ### Testing the Code
