@@ -34,7 +34,7 @@ Make sure you are in the top level of the GroBot repository when running these c
 ~$ sudo apt-get install python3 python3-pip nodejs
 ~$ sudo npm install -g bower polymer-cli redux web-component-tester
 ~$ bower install
-~$ pip3 install pyserial tornado
+~$ sudo pip3 install pyserial tornado
 ```
 
 ### Running a Test Instance
