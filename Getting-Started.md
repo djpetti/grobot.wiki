@@ -30,7 +30,7 @@ Unfortunately, the MCU code can not be easily tested on your machine at this tim
 Make sure you are in the top level of the GroBot repository when running these commands.
 
 ```
-~$ curl -sL https://deb.nodesource.com/setup_7.x | bash -
+~$ curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
 ~$ sudo apt-get install python3 python3-pip nodejs
 ~$ sudo npm install -g bower polymer-cli redux web-component-tester
 ~$ bower install
