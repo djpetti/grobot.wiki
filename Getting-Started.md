@@ -37,6 +37,8 @@ Make sure you are in the top level of the GroBot repository when running these c
 ~$ sudo pip3 install pyserial tornado motor
 ```
 
+**NOTE:** The web backend currently requires at least Python 3.5. If you are running Ubuntu 16.04, or another distribution of similar newness, this should be installed by default. If you are not, however, you may have to manually install it.
+
 ### Running a Test Instance
 
 A test instance of the web interface can be run on your local machine using the ```deploy.py``` script. This script has many options and can do various things, (```deploy.py -h```) but for now we will invoke it without arguments:
