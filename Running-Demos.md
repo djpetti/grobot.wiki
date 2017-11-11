@@ -10,7 +10,7 @@ Obviously, running a demo requires that you have the current code up and running
 
 One difference between running the code for a demo and running it for development is that for the former, you needn't actually *change* the code. This means that you can cheat and run the demo within a Docker container instead of directly on your computer. This is advantageous, because you don't have to bother setting up the full development environment. Note, though, that if you already have the development environment set up properly, Docker is probably not worth your time.
 
-The procedure for using Docker is relatively simple. First, if you have not installed Docker already, make sure you do that. (This guide)[https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04] is a helpful resource on that front.
+The procedure for using Docker is relatively simple. First, if you have not installed Docker already, make sure you do that. [This guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04) is a helpful resource on that front.
 
 Once Docker is installed, check the Grobot repository, and make sure that you are on the **devel** branch. You should see a script in the root directory called ```run_in_container.sh```. You can simply run this script as you would ```deploy.py```, passing all the same arguments.
 
